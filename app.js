@@ -83,7 +83,7 @@
   });
   video.addEventListener('error', () => { if (dialog.open && video.hasAttribute('src')) $('#video-error').hidden = false; });
 
-  const brandPriority = ['Nippon Paint','Apsara','Bobakat','CORE','nasscom','SEBI','AMFI','NCDEX','Jyothy Labs','Bada Finance','KDM','Dhuleva','FatakPay','Saraswat Bank','Jayant','Love Today','WE Herbal','HDM'];
+  const brandPriority = ['Nippon Paint','Meghalaya 2027','Apsara','Bobakat','CORE','nasscom','SEBI','AMFI','NCDEX','Jyothy Labs','Bada Finance','KDM','Dhuleva','FatakPay','Saraswat Bank','Jayant','Love Today','WE Herbal','HDM'];
   const getBrands = project => project.brands || [project.brand];
   const rank = brand => { const i = brandPriority.indexOf(brand); return i < 0 ? 100 : i; };
   const brandNames = [...new Set(projects.flatMap(getBrands))].sort((a,b) => rank(a) - rank(b) || a.localeCompare(b));

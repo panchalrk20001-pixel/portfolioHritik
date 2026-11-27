@@ -1,5 +1,19 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "film-meghalaya-2027-cinematic",
+    "brand": "Meghalaya 2027",
+    "brands": [
+      "Meghalaya 2027"
+    ],
+    "title": "39th National Games · Cinematic film",
+    "duration": 74,
+    "width": 1280,
+    "height": 720,
+    "format": "landscape",
+    "src": "assets/media/film-meghalaya-2027-cinematic.mp4",
+    "poster": "assets/media/film-meghalaya-2027-cinematic.webp"
+  },
+  {
     "id": "film-nippon-vtech-game-on",
     "brand": "Nippon Paint",
     "brands": [

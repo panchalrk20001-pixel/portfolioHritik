@@ -3,7 +3,7 @@ HRITIK PANCHAL — VIDEO EDITING & MOTION DESIGN PORTFOLIO
 Live website: https://panchalrk20001-pixel.github.io/portfolioHritik/
 Repository: https://github.com/panchalrk20001-pixel/portfolioHritik
 
-This folder contains the complete static website and all 51 optimized videos.
+This folder contains the complete static website and all 52 optimized videos.
 Open index.html in a browser to preview it. No build or installation is required.
 
 CUSTOMIZE
@@ -14,18 +14,19 @@ About and Services copy is in index.html. Colours and animation styles are in st
 GALLERY AND MOTION
 The gallery starts with 12 films. Reveal more films shows the next batch.
 Brand and format filters work together. SEBI / AMFI films appear under both brands.
-There are 34 vertical films, 16 landscape films, and 1 square film.
+There are 34 vertical films, 17 landscape films, and 1 square film.
 The magical black-and-yellow design includes floating frames, candles, and particles.
 Motion can be switched off, and the website respects device reduced-motion settings.
 The particle effect pauses off-screen, in background tabs, and while a film is open.
 
 MEDIA AND PERFORMANCE
-All 51 films have web-optimized H.264 MP4 copies with fast-start playback.
+All 52 films have web-optimized H.264 MP4 copies with fast-start playback.
 Audio is AAC where present. The longer video dimension is at most 1280 pixels.
 Each video is below 25 MiB. No videos download until a visitor opens a project.
 Closing a film stops playback and releases its source.
 WebP thumbnails load lazily. Fonts are hosted locally.
-The 22 newest videos were reduced from 1,380.8 MiB to 74.1 MiB (94.6% smaller).
+The previous batch of 22 videos was reduced from 1,380.8 MiB to 74.1 MiB (94.6% smaller).
+Meghalaya 2027 is a 74-second landscape film, reduced from 139.8 MiB to 12.4 MiB (91.1% smaller).
 All original source videos remain unchanged.
 
 UPDATING GITHUB PAGES
