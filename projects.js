@@ -1,5 +1,313 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "film-nippon-vtech-game-on",
+    "brand": "Nippon Paint",
+    "brands": [
+      "Nippon Paint"
+    ],
+    "title": "V-tech · Game on",
+    "duration": 134,
+    "width": 1920,
+    "height": 1080,
+    "format": "landscape",
+    "src": "assets/media/film-nippon-vtech-game-on.mp4",
+    "poster": "assets/media/film-nippon-vtech-game-on.webp"
+  },
+  {
+    "id": "film-bada-finance-reel-3",
+    "brand": "Bada Finance",
+    "brands": [
+      "Bada Finance"
+    ],
+    "title": "One loan. Many possibilities.",
+    "duration": 59.06,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-bada-finance-reel-3.mp4",
+    "poster": "assets/media/film-bada-finance-reel-3.webp"
+  },
+  {
+    "id": "film-bobcat-july",
+    "brand": "Bobakat",
+    "brands": [
+      "Bobakat"
+    ],
+    "title": "Meet your new boba crush",
+    "duration": 10.38,
+    "width": 720,
+    "height": 1280,
+    "format": "portrait",
+    "src": "assets/media/film-bobcat-july.mp4",
+    "poster": "assets/media/film-bobcat-july.webp"
+  },
+  {
+    "id": "film-bobcat-brand-story",
+    "brand": "Bobakat",
+    "brands": [
+      "Bobakat"
+    ],
+    "title": "The Bobakat story",
+    "duration": 61.73,
+    "width": 1280,
+    "height": 720,
+    "format": "landscape",
+    "src": "assets/media/film-bobcat-brand-story.mp4",
+    "poster": "assets/media/film-bobcat-brand-story.webp"
+  },
+  {
+    "id": "film-bobcat-dehradun",
+    "brand": "Bobakat",
+    "brands": [
+      "Bobakat"
+    ],
+    "title": "Now open · Dehradun",
+    "duration": 15,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-bobcat-dehradun.mp4",
+    "poster": "assets/media/film-bobcat-dehradun.webp"
+  },
+  {
+    "id": "film-core-september-30",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Take your sound outside",
+    "duration": 6.04,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-core-september-30.mp4",
+    "poster": "assets/media/film-core-september-30.webp"
+  },
+  {
+    "id": "film-core-october-28",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Live more with CORE",
+    "duration": 6.47,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-core-october-28.mp4",
+    "poster": "assets/media/film-core-october-28.webp"
+  },
+  {
+    "id": "film-core-october-26",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Find your rhythm",
+    "duration": 11.04,
+    "width": 2160,
+    "height": 3780,
+    "format": "portrait",
+    "src": "assets/media/film-core-october-26.mp4",
+    "poster": "assets/media/film-core-october-26.webp"
+  },
+  {
+    "id": "film-core-august-20",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Play. Vibe. Repeat.",
+    "duration": 10.14,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-core-august-20.mp4",
+    "poster": "assets/media/film-core-august-20.webp"
+  },
+  {
+    "id": "film-core-dussehra",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Happy Dussehra",
+    "duration": 13.7,
+    "width": 3240,
+    "height": 5760,
+    "format": "portrait",
+    "src": "assets/media/film-core-dussehra.mp4",
+    "poster": "assets/media/film-core-dussehra.webp"
+  },
+  {
+    "id": "film-core-october-13",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Pump up the volume",
+    "duration": 9.04,
+    "width": 1440,
+    "height": 2560,
+    "format": "portrait",
+    "src": "assets/media/film-core-october-13.mp4",
+    "poster": "assets/media/film-core-october-13.webp"
+  },
+  {
+    "id": "film-core-october-13-second",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "A festival of sound",
+    "duration": 10,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-core-october-13-second.mp4",
+    "poster": "assets/media/film-core-october-13-second.webp"
+  },
+  {
+    "id": "film-core-september-9",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "Sound in motion",
+    "duration": 19.83,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-core-september-9.mp4",
+    "poster": "assets/media/film-core-september-9.webp"
+  },
+  {
+    "id": "film-apsara-diwali",
+    "brand": "Apsara",
+    "brands": [
+      "Apsara"
+    ],
+    "title": "Iss Diwali, dil pighlega",
+    "duration": 47.32,
+    "width": 1280,
+    "height": 720,
+    "format": "landscape",
+    "src": "assets/media/film-apsara-diwali.mp4",
+    "poster": "assets/media/film-apsara-diwali.webp"
+  },
+  {
+    "id": "film-jyothy-labs-second",
+    "brand": "Jyothy Labs",
+    "brands": [
+      "Jyothy Labs"
+    ],
+    "title": "Freshness that stays with you",
+    "duration": 14.73,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-jyothy-labs-second.mp4",
+    "poster": "assets/media/film-jyothy-labs-second.webp"
+  },
+  {
+    "id": "film-jyothy-labs-first",
+    "brand": "Jyothy Labs",
+    "brands": [
+      "Jyothy Labs"
+    ],
+    "title": "Margo · Naturally neem",
+    "duration": 9.87,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-jyothy-labs-first.mp4",
+    "poster": "assets/media/film-jyothy-labs-first.webp"
+  },
+  {
+    "id": "film-kdm-nd-mali",
+    "brand": "KDM",
+    "brands": [
+      "KDM"
+    ],
+    "title": "15 years. One story.",
+    "duration": 30,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-kdm-nd-mali.mp4",
+    "poster": "assets/media/film-kdm-nd-mali.webp"
+  },
+  {
+    "id": "film-ncdex-event",
+    "brand": "NCDEX",
+    "brands": [
+      "NCDEX"
+    ],
+    "title": "A bigger leap · Event highlights",
+    "duration": 62.5,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-ncdex-event.mp4",
+    "poster": "assets/media/film-ncdex-event.webp"
+  },
+  {
+    "id": "film-ncdex-independence",
+    "brand": "NCDEX",
+    "brands": [
+      "NCDEX"
+    ],
+    "title": "Independence Day · Many voices",
+    "duration": 75.8,
+    "width": 1920,
+    "height": 1080,
+    "format": "landscape",
+    "src": "assets/media/film-ncdex-independence.mp4",
+    "poster": "assets/media/film-ncdex-independence.webp"
+  },
+  {
+    "id": "film-ncdex-finndex",
+    "brand": "NCDEX",
+    "brands": [
+      "NCDEX"
+    ],
+    "title": "FINNDEX · A second view",
+    "duration": 67.04,
+    "width": 1344,
+    "height": 768,
+    "format": "landscape",
+    "src": "assets/media/film-ncdex-finndex.mp4",
+    "poster": "assets/media/film-ncdex-finndex.webp"
+  },
+  {
+    "id": "film-we-herbal-finalists",
+    "brand": "WE Herbal",
+    "brands": [
+      "WE Herbal"
+    ],
+    "title": "Meet the top five finalists",
+    "duration": 36,
+    "width": 1080,
+    "height": 1920,
+    "format": "portrait",
+    "src": "assets/media/film-we-herbal-finalists.mp4",
+    "poster": "assets/media/film-we-herbal-finalists.webp"
+  },
+  {
+    "id": "film-core-diwali",
+    "brand": "CORE",
+    "brands": [
+      "CORE"
+    ],
+    "title": "This Diwali, bring sound home",
+    "duration": 32.3,
+    "width": 2160,
+    "height": 3840,
+    "format": "portrait",
+    "src": "assets/media/film-core-diwali.mp4",
+    "poster": "assets/media/film-core-diwali.webp"
+  },
+  {
     "id": "hr-brand-film",
     "title": "Apsara · The brand story",
     "duration": 103.02000000000001,
@@ -7,7 +315,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1080,
     "format": "landscape",
     "src": "assets/media/hr-brand-film.mp4",
-    "poster": "assets/media/hr-brand-film.jpg",
+    "poster": "assets/media/hr-brand-film.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -21,7 +329,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/kesar-pista.mp4",
-    "poster": "assets/media/kesar-pista.jpg",
+    "poster": "assets/media/kesar-pista.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -35,7 +343,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/jodhpur-opening.mp4",
-    "poster": "assets/media/jodhpur-opening.jpg",
+    "poster": "assets/media/jodhpur-opening.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -49,7 +357,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/opening-soon.mp4",
-    "poster": "assets/media/opening-soon.jpg",
+    "poster": "assets/media/opening-soon.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -63,7 +371,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/apsara.mp4",
-    "poster": "assets/media/apsara.jpg",
+    "poster": "assets/media/apsara.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -77,7 +385,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/contest.mp4",
-    "poster": "assets/media/contest.jpg",
+    "poster": "assets/media/contest.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -91,7 +399,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/store-openings.mp4",
-    "poster": "assets/media/store-openings.jpg",
+    "poster": "assets/media/store-openings.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -105,7 +413,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/sangli-opening.mp4",
-    "poster": "assets/media/sangli-opening.jpg",
+    "poster": "assets/media/sangli-opening.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -119,7 +427,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 2160,
     "format": "landscape",
     "src": "assets/media/shole.mp4",
-    "poster": "assets/media/shole.jpg",
+    "poster": "assets/media/shole.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -133,7 +441,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1920,
     "format": "portrait",
     "src": "assets/media/project-a.mp4",
-    "poster": "assets/media/project-a.jpg",
+    "poster": "assets/media/project-a.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -147,7 +455,7 @@ window.PORTFOLIO_PROJECTS = [
     "height": 1280,
     "format": "portrait",
     "src": "assets/media/project-ff.mp4",
-    "poster": "assets/media/project-ff.jpg",
+    "poster": "assets/media/project-ff.webp",
     "brand": "Apsara",
     "brands": [
       "Apsara"
@@ -165,7 +473,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "A new perspective on living",
     "src": "assets/media/new-dhuleva-dhulevav11.mp4",
-    "poster": "assets/media/new-dhuleva-dhulevav11.jpg"
+    "poster": "assets/media/new-dhuleva-dhulevav11.webp"
   },
   {
     "id": "new-dhuleva-dhuleva",
@@ -179,7 +487,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Property teaser",
     "src": "assets/media/new-dhuleva-dhuleva.mp4",
-    "poster": "assets/media/new-dhuleva-dhuleva.jpg"
+    "poster": "assets/media/new-dhuleva-dhuleva.webp"
   },
   {
     "id": "new-fatakpay-1fatakpay",
@@ -193,7 +501,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "The process, explained",
     "src": "assets/media/new-fatakpay-1fatakpay.mp4",
-    "poster": "assets/media/new-fatakpay-1fatakpay.jpg"
+    "poster": "assets/media/new-fatakpay-1fatakpay.webp"
   },
   {
     "id": "new-general-customers-video-2final",
@@ -207,7 +515,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Lakhpati recurring deposit",
     "src": "assets/media/new-general-customers-video-2final.mp4",
-    "poster": "assets/media/new-general-customers-video-2final.jpg"
+    "poster": "assets/media/new-general-customers-video-2final.webp"
   },
   {
     "id": "new-jayant19aug",
@@ -221,7 +529,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "A story of growth",
     "src": "assets/media/new-jayant19aug.mp4",
-    "poster": "assets/media/new-jayant19aug.jpg"
+    "poster": "assets/media/new-jayant19aug.webp"
   },
   {
     "id": "new-kosmic-water-base-v4",
@@ -235,7 +543,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Kosmic · Water-base finish",
     "src": "assets/media/new-kosmic-water-base-v4.mp4",
-    "poster": "assets/media/new-kosmic-water-base-v4.jpg"
+    "poster": "assets/media/new-kosmic-water-base-v4.webp"
   },
   {
     "id": "new-love-today-v2",
@@ -249,7 +557,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Your odds deserve an upgrade",
     "src": "assets/media/new-love-today-v2.mp4",
-    "poster": "assets/media/new-love-today-v2.jpg"
+    "poster": "assets/media/new-love-today-v2.webp"
   },
   {
     "id": "new-nasscom-2nasscomteaser-webinar-namita",
@@ -263,7 +571,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Namita Jain · Webinar teaser",
     "src": "assets/media/new-nasscom-2nasscomteaser-webinar-namita.mp4",
-    "poster": "assets/media/new-nasscom-2nasscomteaser-webinar-namita.jpg"
+    "poster": "assets/media/new-nasscom-2nasscomteaser-webinar-namita.webp"
   },
   {
     "id": "new-nasscom-namita-jain-v2",
@@ -277,7 +585,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Tech Bytes · Namita Jain short",
     "src": "assets/media/new-nasscom-namita-jain-v2.mp4",
-    "poster": "assets/media/new-nasscom-namita-jain-v2.jpg"
+    "poster": "assets/media/new-nasscom-namita-jain-v2.webp"
   },
   {
     "id": "new-nasscom-nasscomfinal",
@@ -291,7 +599,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "World AI Day · Industry voices",
     "src": "assets/media/new-nasscom-nasscomfinal.mp4",
-    "poster": "assets/media/new-nasscom-nasscomfinal.jpg"
+    "poster": "assets/media/new-nasscom-nasscomfinal.webp"
   },
   {
     "id": "new-nasscom-nasscomv6",
@@ -305,7 +613,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Industry transformation",
     "src": "assets/media/new-nasscom-nasscomv6.mp4",
-    "poster": "assets/media/new-nasscom-nasscomv6.jpg"
+    "poster": "assets/media/new-nasscom-nasscomv6.webp"
   },
   {
     "id": "new-nasscom-tech-byte-namita-jain",
@@ -319,7 +627,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Tech Bytes · Namita Jain interview",
     "src": "assets/media/new-nasscom-tech-byte-namita-jain.mp4",
-    "poster": "assets/media/new-nasscom-tech-byte-namita-jain.jpg"
+    "poster": "assets/media/new-nasscom-tech-byte-namita-jain.webp"
   },
   {
     "id": "new-nippon1v3",
@@ -333,7 +641,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Radiant · Acrylic PU",
     "src": "assets/media/new-nippon1v3.mp4",
-    "poster": "assets/media/new-nippon1v3.jpg"
+    "poster": "assets/media/new-nippon1v3.webp"
   },
   {
     "id": "new-option-2",
@@ -347,7 +655,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "A conversation about trust",
     "src": "assets/media/new-option-2.mp4",
-    "poster": "assets/media/new-option-2.jpg"
+    "poster": "assets/media/new-option-2.webp"
   },
   {
     "id": "new-power-of-compoundingv3",
@@ -362,7 +670,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "The power of compounding",
     "src": "assets/media/new-power-of-compoundingv3.mp4",
-    "poster": "assets/media/new-power-of-compoundingv3.jpg"
+    "poster": "assets/media/new-power-of-compoundingv3.webp"
   },
   {
     "id": "new-sebi-jagrook-hinglish-launch-30s-top-right-logo",
@@ -376,7 +684,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Jagruk investor campaign",
     "src": "assets/media/new-sebi-jagrook-hinglish-launch-30s-top-right-logo.mp4",
-    "poster": "assets/media/new-sebi-jagrook-hinglish-launch-30s-top-right-logo.jpg"
+    "poster": "assets/media/new-sebi-jagrook-hinglish-launch-30s-top-right-logo.webp"
   },
   {
     "id": "new-sebi-v9",
@@ -390,7 +698,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "Samajh se investing simple",
     "src": "assets/media/new-sebi-v9.mp4",
-    "poster": "assets/media/new-sebi-v9.jpg"
+    "poster": "assets/media/new-sebi-v9.webp"
   },
   {
     "id": "new-what-should-weigh-morev2",
@@ -405,6 +713,6 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "title": "What should weigh more?",
     "src": "assets/media/new-what-should-weigh-morev2.mp4",
-    "poster": "assets/media/new-what-should-weigh-morev2.jpg"
+    "poster": "assets/media/new-what-should-weigh-morev2.webp"
   }
 ];

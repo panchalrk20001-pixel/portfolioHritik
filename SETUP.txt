@@ -1,55 +1,41 @@
-YOUR VIDEO EDITING & MOTION DESIGN PORTFOLIO
+HRITIK PANCHAL — VIDEO EDITING & MOTION DESIGN PORTFOLIO
 
-This folder contains the complete website and all 29 optimized videos.
-Open index.html in a browser to preview it locally. No build or installation is required.
+Live website: https://panchalrk20001-pixel.github.io/portfolioHritik/
+Repository: https://github.com/panchalrk20001-pixel/portfolioHritik
+
+This folder contains the complete static website and all 51 optimized videos.
+Open index.html in a browser to preview it. No build or installation is required.
 
 CUSTOMIZE
-Open site-config.js in a text editor:
-- Replace BRAND NAME with your brand whenever you are ready.
-- Put your real contact email between the empty quotes after email.
-- Add your social profile URLs if wanted.
+Your name, email, phone number, and optional social links are in site-config.js.
+Edit titles, brand labels, and project order in projects.js. Media is in assets/media.
+About and Services copy is in index.html. Colours and animation styles are in styles.css.
 
-Edit project titles, brand labels, and their order in projects.js. The media files are in
-assets/media. About and Services text can be edited in index.html.
-The Work section groups projects by brand. The Brand selector also works with
-the Vertical, Landscape, and Square filters. Shared SEBI / AMFI projects appear
-under both brand filters. Your personal BRAND NAME placeholder is unchanged.
+GALLERY AND MOTION
+The gallery starts with 12 films. Reveal more films shows the next batch.
+Brand and format filters work together. SEBI / AMFI films appear under both brands.
+There are 34 vertical films, 16 landscape films, and 1 square film.
+The magical black-and-yellow design includes floating frames, candles, and particles.
+Motion can be switched off, and the website respects device reduced-motion settings.
+The particle effect pauses off-screen, in background tabs, and while a film is open.
 
-GITHUB PAGES
-The website has been prepared for GitHub Pages, but it has not been published
-until a GitHub account and repository are connected and deployment succeeds.
+MEDIA AND PERFORMANCE
+All 51 films have web-optimized H.264 MP4 copies with fast-start playback.
+Audio is AAC where present. The longer video dimension is at most 1280 pixels.
+Each video is below 25 MiB. No videos download until a visitor opens a project.
+Closing a film stops playback and releases its source.
+WebP thumbnails load lazily. Fonts are hosted locally.
+The 22 newest videos were reduced from 1,380.8 MiB to 74.1 MiB (94.6% smaller).
+All original source videos remain unchanged.
 
-Option A: easiest manual publication
-1. Create a public GitHub repository, for example portfolio.
-2. Upload the CONTENTS of this folder to the main branch. index.html must be
-   at the repository root, with assets alongside it. Do not upload the ZIP itself.
-3. In Settings > Pages, select Deploy from a branch, main, / (root), and Save.
-4. GitHub shows your live website URL when publication finishes.
-5. For this branch-based option, omit the .github folder when uploading.
+UPDATING GITHUB PAGES
+The existing site publishes from the main branch, / (root), using GitHub Pages.
+Copy this folder's contents to the repository root, excluding .github.
+Commit and push through Git; do not upload the ZIP as the website.
+Keep .nojekyll. index.html and assets must remain at the repository root.
+Later pushes to main trigger publication automatically.
+An optional .github workflow is included only for migrating to Actions-based hosting;
+the current repository uses branch-based publication and does not need this workflow.
 
-Option B: automated publication
-Push all files, including .github/workflows/pages.yml, to main. In Settings >
-Pages, choose GitHub Actions as the source. Run the Deploy portfolio workflow
-if the initial run happened before Pages was enabled. Later commits publish
-automatically.
-
-GitHub Pages is available for public repositories on GitHub Free:
-https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
-Official workflow documentation:
-https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
-
-MEDIA
-All 29 source videos were included, including 18 additions from the source
-folder and its Dhuleva, FatakPay, and nasscom subfolders.
-Copies were compressed to H.264/AAC MP4,
-with the longer dimension at most 1280 pixels and fast-start playback enabled.
-Each video is below 25 MiB. Videos load only when a visitor opens a project.
-Your source videos were not modified. Still frames provide the thumbnails.
-The format filters separate 17 vertical films, 11 landscape films, and 1 square film.
-
-The fonts are included locally with their SIL Open Font License files.
-The site does not depend on remote font servers, paid services, analytics,
-third-party video players, npm dependencies, or a website builder.
-
-Contact email is intentionally blank until supplied. The contact section
-shows a clear placeholder rather than an email link to an invented address.
+The website has no paid dependencies, remote font servers, analytics, or third-party
+video players. Font licences are included in assets/fonts.
