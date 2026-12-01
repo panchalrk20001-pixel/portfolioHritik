@@ -20,12 +20,12 @@ window.PORTFOLIO_PROJECTS = [
       "Nippon Paint"
     ],
     "title": "V-tech · Game on",
-    "duration": 134,
-    "width": 1920,
-    "height": 1080,
+    "duration": 114.8,
+    "width": 1280,
+    "height": 720,
     "format": "landscape",
-    "src": "assets/media/film-nippon-vtech-game-on.mp4",
-    "poster": "assets/media/film-nippon-vtech-game-on.webp"
+    "src": "assets/media/film-nippon-vtech-game-on-v4-6-2.mp4",
+    "poster": "assets/media/film-nippon-vtech-game-on-v4-6-2.webp"
   },
   {
     "id": "film-bada-finance-reel-3",

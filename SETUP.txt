@@ -27,6 +27,7 @@ Closing a film stops playback and releases its source.
 WebP thumbnails load lazily. Fonts are hosted locally.
 The previous batch of 22 videos was reduced from 1,380.8 MiB to 74.1 MiB (94.6% smaller).
 Meghalaya 2027 is a 74-second landscape film, reduced from 139.8 MiB to 12.4 MiB (91.1% smaller).
+V-tech Game On now uses the V4.6.2 Music Revised master (1 minute 55 seconds).
 All original source videos remain unchanged.
 
 UPDATING GITHUB PAGES
